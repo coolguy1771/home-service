@@ -26,7 +26,7 @@ Exec=--log-dhcp --log-queries --no-daemon \
   --dhcp-boot=tag:arm64,ipxe-arm64.efi \
   --dhcp-userclass=set:ipxe,iPXE \
   --dhcp-boot=tag:ipxe,http://10.10.10.75/boot.ipxe
-Image=ghcr.io/coolguy1771/dhcp-relay-master:rolling@sha256:43c2fddf2f9639a0686ea3aca5478b2fd8ffa4d94cc4dc9d3170579fb1f28bda
+Image=ghcr.io/coolguy1771/dhcp-relay-master:rolling@sha256:7b32c1a5485afa94c7b5d369da30b947b1e6915fd73533a073266ecfac729049
 Network=host
 
 [Service]
